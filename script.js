@@ -12,7 +12,7 @@ const botaoZerarPlacar = document.getElementById("zerar-placar");
 
 
 // URLs das imagens para os jogadores
-const imagemX = 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Red_X.svg/2048px-Red_X.svg.png';  // Imagem do X
+const imagemX = 'https://cdn-icons-png.flaticon.com/512/6156/6156464.png';  // Imagem do X
 const imagemO = 'https://upload.wikimedia.org/wikipedia/commons/2/2d/O-Jolle_insigna.png';  // Imagem do O
 
 function clicarQuadrado(evento) {
